@@ -1,0 +1,24 @@
+# Python cache & compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Jupyter / Colab checkpoints
+.ipynb_checkpoints/
+
+# Environment variables & secrets
+.env
+.streamlit/secrets.toml
+
+# Editor & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
