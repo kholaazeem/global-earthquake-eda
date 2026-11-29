@@ -4,6 +4,7 @@ An end-to-end **Exploratory Data Analysis (EDA)** and interactive **Streamlit Ta
 
 ### 🌐 Live Interactive Dashboard
 👉 **[Launch SEISMO-HUD Live App on Streamlit Cloud](https://global-earthquake-eda-k7daqwbwxhzewnrzsgssgz.streamlit.app/)**
+📊 **[View Project Presentation on Google Slides](https://docs.google.com/presentation/d/1R5JpC1x5ZkUWxBOnqPz4_LdPdAb4v6hGmIOGPD2fCpU/edit?usp=sharing)**
 
 ---
 
